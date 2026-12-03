@@ -1,0 +1,6 @@
+item,statement,spearman_rho,p,mean
+sat_fees,Fees are transparent,0.69,4.3338643316813446e-104,2.88
+sat_advice,Advice fits my needs,0.56,1.8147205894630188e-61,3.25
+sat_security,I feel my money and data are safe,0.46,1.793374851509556e-40,3.72
+sat_app,Mobile app is easy to use,0.41,3.9063093952451e-32,3.56
+sat_branch,Branch staff are helpful,0.34,2.0829587517888815e-21,3.49

@@ -1,0 +1,743 @@
+respondent_id,segment,age_group,main_channel,sat_app,sat_branch,sat_fees,sat_advice,sat_security,duration_sec,nps,comment
+R0001,Family,35-54,App,1,1,2,1,3,311,2,
+R0002,Retiree,55+,Phone,2,3,2,4,3,481,6,App login takes too long
+R0003,Family,35-54,Branch,1,1,1,1,4,561,3,
+R0004,Young professional,25-34,Online banking,5,2,3,3,3,617,6,Friendly staff in my branch
+R0005,Young professional,25-34,Online banking,4,4,3,3,5,563,10,Fees are hard to understand
+R0006,Retiree,55+,Branch,4,5,4,2,2,494,8,
+R0007,Student,18-24,Online banking,4,3,4,4,5,276,10,Friendly staff in my branch
+R0008,Retiree,55+,Online banking,4,3,3,3,4,575,9,
+R0009,Family,35-54,Branch,1,3,2,4,4,563,3,The app crashes sometimes
+R0010,Young professional,25-34,App,4,3,3,5,3,521,9,
+R0011,Young professional,25-34,App,5,2,3,3,4,517,10,
+R0012,Young professional,25-34,App,3,3,2,3,4,430,3,Unexpected account fee last month
+R0014,Young professional,25-34,App,4,4,1,2,3,550,3,
+R0015,Family,35-54,Online banking,1,3,1,1,2,573,1,
+R0016,Family,35-54,App,4,3,5,5,4,296,10,
+R0017,Retiree,55+,Branch,4,4,4,3,2,530,6,
+R0018,Family,35-54,Online banking,4,4,3,3,4,450,8,
+R0020,Retiree,55+,Branch,3,3,2,4,3,454,6,Please explain the fees more clearly
+R0021,Young professional,25-34,App,4,4,3,3,4,554,9,Fees are hard to understand
+R0024,Student,18-24,App,5,4,4,3,4,256,10,
+R0025,Student,18-24,App,4,3,4,2,5,520,8,
+R0026,Family,35-54,Branch,1,3,2,2,2,427,3,
+R0027,Young professional,25-34,App,5,4,2,2,3,287,6,Fees are hard to understand
+R0028,Retiree,55+,Online banking,4,5,3,3,4,506,10,
+R0029,Family,35-54,Online banking,3,3,2,4,2,258,7,
+R0030,Family,35-54,Online banking,1,2,3,5,3,529,9,
+R0031,Family,35-54,Branch,3,4,4,5,4,624,10,
+R0033,Student,18-24,Online banking,2,3,3,3,3,532,4,
+R0034,Young professional,25-34,Online banking,3,2,3,1,3,476,6,
+R0035,Family,35-54,Branch,3,3,2,2,5,500,6,
+R0036,Young professional,25-34,Branch,5,3,5,5,4,261,10,
+R0037,Young professional,25-34,App,4,3,2,3,2,495,4,Please explain the fees more clearly
+R0038,Student,18-24,App,4,4,3,2,5,438,6,Advisor understood my situation
+R0039,Retiree,55+,Phone,2,5,4,1,2,511,6,
+R0040,Student,18-24,App,5,2,1,4,4,423,6,
+R0041,Young professional,25-34,App,5,4,3,3,2,553,6,Good fraud protection
+R0042,Retiree,55+,Online banking,3,4,3,3,3,455,6,
+R0043,Family,35-54,App,3,3,3,4,5,504,9,
+R0044,Retiree,55+,Online banking,4,5,3,4,5,586,10,
+R0046,Family,35-54,Branch,2,3,2,4,3,541,5,Love the new app design
+R0047,Student,18-24,App,4,4,2,2,3,450,4,
+R0048,Family,35-54,Phone,4,2,3,3,5,485,10,
+R0050,Retiree,55+,App,4,3,4,3,2,515,8,Good fraud protection
+R0051,Young professional,25-34,Phone,4,5,2,3,4,569,8,
+R0052,Family,35-54,Online banking,2,3,2,3,2,414,8,
+R0053,Student,18-24,App,3,4,2,2,3,518,6,
+R0054,Young professional,25-34,App,5,4,3,4,4,474,7,Fees are hard to understand
+R0055,Young professional,25-34,App,2,3,2,2,3,292,4,Love the new app design
+R0056,Student,18-24,Branch,3,3,3,2,2,465,5,
+R0057,Retiree,55+,Branch,4,3,2,1,3,580,4,
+R0058,Young professional,25-34,App,4,4,3,2,3,366,5,Advice was too general
+R0059,Retiree,55+,Branch,2,4,3,4,3,213,7,App login takes too long
+R0060,Family,35-54,Online banking,1,4,3,5,3,448,7,
+R0061,Family,35-54,App,4,1,3,2,5,348,7,Long waiting time in the branch
+R0062,Family,35-54,Online banking,5,4,3,3,5,648,9,
+R0063,Family,35-54,Online banking,5,5,1,4,4,419,5,Fees are hard to understand
+R0064,Student,18-24,Online banking,4,2,5,4,3,423,9,Friendly staff in my branch
+R0065,Young professional,25-34,Online banking,4,3,3,2,4,350,6,
+R0066,Young professional,25-34,App,3,5,4,4,3,454,10,Love the new app design
+R0067,Young professional,25-34,App,4,4,3,1,3,357,6,
+R0068,Student,18-24,App,3,2,2,2,3,317,5,
+R0069,Retiree,55+,Phone,3,5,2,4,2,417,2,Unexpected account fee last month
+R0070,Young professional,25-34,App,5,5,3,5,4,328,9,
+R0071,Family,35-54,Online banking,4,4,3,3,4,580,7,Fees are hard to understand
+R0072,Young professional,25-34,Online banking,4,4,3,4,3,286,8,Please explain the fees more clearly
+R0073,Retiree,55+,Online banking,4,4,1,3,3,415,3,Fees are hard to understand
+R0074,Family,35-54,Branch,3,3,3,5,4,343,8,
+R0076,Retiree,55+,Branch,3,4,2,2,2,620,8,
+R0077,Retiree,55+,Branch,3,5,4,5,5,176,10,The app crashes sometimes
+R0078,Retiree,55+,App,4,5,1,5,4,596,7,
+R0079,Family,35-54,App,3,3,2,2,3,258,5,
+R0080,Student,18-24,Online banking,4,1,3,2,3,435,6,
+R0081,Young professional,25-34,App,5,3,2,4,3,691,8,
+R0082,Retiree,55+,Branch,4,5,2,4,4,174,7,
+R0084,Young professional,25-34,Online banking,2,2,1,2,3,579,4,
+R0086,Family,35-54,Online banking,3,5,3,3,5,360,8,
+R0087,Family,35-54,Online banking,3,3,4,2,3,420,9,
+R0088,Young professional,25-34,Online banking,5,5,3,3,5,311,9,
+R0089,Young professional,25-34,Online banking,4,3,2,3,4,439,5,
+R0091,Student,18-24,App,2,4,2,4,4,379,6,Love the new app design
+R0092,Retiree,55+,Phone,4,2,4,3,3,441,8,
+R0093,Young professional,25-34,App,5,4,4,4,5,566,10,
+R0095,Young professional,25-34,Online banking,5,3,4,5,4,355,10,
+R0096,Family,35-54,App,5,4,4,4,5,460,10,Friendly staff in my branch
+R0097,Student,18-24,App,5,4,5,4,5,358,10,
+R0098,Young professional,25-34,App,3,2,3,3,3,348,8,Long waiting time in the branch
+R0099,Student,18-24,App,3,5,3,3,4,377,7,App login takes too long
+R0100,Student,18-24,App,3,3,4,3,4,350,9,
+R0101,Retiree,55+,Online banking,3,4,4,5,3,221,10,
+R0102,Family,35-54,App,3,2,3,4,2,190,8,Friendly staff in my branch
+R0103,Young professional,25-34,App,4,3,3,5,4,338,9,
+R0104,Family,35-54,Branch,3,4,3,4,4,440,6,Love the new app design
+R0105,Retiree,55+,Branch,3,4,5,4,2,567,10,
+R0106,Young professional,25-34,App,4,3,3,3,4,362,8,
+R0107,Family,35-54,Online banking,3,2,2,2,3,405,5,Long waiting time in the branch
+R0108,Family,35-54,App,4,4,3,4,4,502,8,
+R0109,Young professional,25-34,App,5,2,3,4,3,511,7,
+R0110,Family,35-54,App,2,2,3,3,4,411,7,
+R0111,Family,35-54,Branch,2,3,2,3,3,418,5,Love the new app design
+R0112,Retiree,55+,Branch,4,4,2,3,5,644,8,
+R0114,Retiree,55+,Branch,3,3,2,4,2,367,8,
+R0115,Student,18-24,Branch,3,2,2,4,3,233,6,
+R0116,Family,35-54,Branch,5,5,4,4,5,475,10,
+R0117,Retiree,55+,Phone,4,5,5,5,5,393,10,The app crashes sometimes
+R0118,Student,18-24,App,5,5,5,5,4,649,10,
+R0119,Young professional,25-34,App,4,3,3,2,3,385,8,Advisor understood my situation
+R0120,Retiree,55+,Branch,3,5,3,3,3,520,7,
+R0121,Student,18-24,App,4,4,2,2,4,534,4,
+R0122,Family,35-54,Branch,5,5,2,4,4,618,7,Fees are hard to understand
+R0123,Family,35-54,Branch,5,5,4,4,4,270,10,Unexpected account fee last month
+R0124,Family,35-54,App,3,2,1,2,2,608,1,Fees are hard to understand
+R0125,Family,35-54,App,4,4,4,2,4,426,6,
+R0126,Young professional,25-34,Branch,4,3,3,3,4,412,8,
+R0127,Young professional,25-34,App,5,1,4,5,5,388,10,
+R0128,Young professional,25-34,App,4,2,3,3,4,378,8,Friendly staff in my branch
+R0129,Student,18-24,App,3,3,3,2,3,384,5,
+R0130,Young professional,25-34,Branch,4,4,2,4,3,150,5,
+R0131,Retiree,55+,App,5,4,3,3,2,484,7,Good fraud protection
+R0132,Family,35-54,Online banking,4,4,1,3,4,432,7,
+R0134,Young professional,25-34,Branch,2,3,4,2,2,417,7,
+R0135,Retiree,55+,Phone,3,4,2,1,2,694,4,
+R0136,Young professional,25-34,Online banking,5,5,4,4,5,469,10,
+R0137,Retiree,55+,Phone,5,5,2,4,5,379,10,
+R0138,Family,35-54,Branch,3,3,4,3,4,625,9,Love the new app design
+R0139,Family,35-54,App,3,5,2,3,5,331,7,
+R0141,Family,35-54,App,2,3,3,2,4,359,4,
+R0142,Family,35-54,Online banking,4,3,2,2,4,396,2,
+R0143,Young professional,25-34,App,3,3,4,4,3,510,9,
+R0144,Retiree,55+,Online banking,5,5,4,5,5,492,10,Fees are hard to understand
+R0145,Young professional,25-34,App,4,3,2,4,3,338,8,
+R0146,Retiree,55+,Online banking,2,5,4,3,5,409,10,App login takes too long
+R0147,Student,18-24,App,4,4,2,4,3,434,7,
+R0148,Young professional,25-34,Branch,3,2,2,3,4,376,6,Branch closed near me
+R0149,Family,35-54,App,3,4,4,4,4,420,10,
+R0150,Retiree,55+,Branch,3,5,2,4,4,340,9,
+R0152,Retiree,55+,Online banking,4,5,2,5,3,429,9,Fees are hard to understand
+R0153,Family,35-54,Online banking,2,4,2,3,5,303,6,The app crashes sometimes
+R0154,Family,35-54,Online banking,5,4,3,5,4,473,10,
+R0155,Family,35-54,Branch,5,4,2,3,4,401,8,Please explain the fees more clearly
+R0156,Retiree,55+,Branch,4,5,3,3,3,316,7,
+R0158,Young professional,25-34,Branch,4,3,1,4,4,368,7,
+R0159,Young professional,25-34,Branch,3,4,3,3,4,405,7,
+R0160,Student,18-24,App,4,4,1,3,4,437,5,Fees are hard to understand
+R0162,Retiree,55+,Branch,4,3,2,2,5,322,6,
+R0163,Retiree,55+,Branch,5,4,1,4,4,591,6,Please explain the fees more clearly
+R0164,Student,18-24,App,5,4,1,3,2,529,6,
+R0165,Family,35-54,Phone,3,4,3,3,3,437,8,
+R0166,Young professional,25-34,App,5,1,3,3,5,535,10,
+R0167,Family,35-54,Online banking,3,3,3,5,5,462,10,
+R0168,Family,35-54,Branch,2,3,2,3,3,394,6,
+R0169,Young professional,25-34,App,4,4,5,3,5,434,10,Got products I did not need
+R0170,Retiree,55+,Branch,3,5,3,5,5,735,10,Love the new app design
+R0171,Young professional,25-34,App,5,5,2,3,5,539,6,Fees are hard to understand
+R0172,Family,35-54,App,4,5,5,4,4,545,10,The app crashes sometimes
+R0173,Family,35-54,Online banking,4,3,3,2,2,378,6,Advice was too general
+R0174,Young professional,25-34,App,5,4,3,5,5,494,10,
+R0175,Student,18-24,Phone,5,5,4,3,3,687,10,
+R0176,Young professional,25-34,App,5,4,4,5,5,473,10,Branch closed near me
+R0177,Family,35-54,Online banking,5,5,4,4,5,549,10,
+R0178,Retiree,55+,Branch,3,4,2,2,2,570,4,
+R0179,Family,35-54,App,2,3,1,2,3,499,2,
+R0180,Student,18-24,Branch,5,2,4,3,4,607,8,Long waiting time in the branch
+R0181,Retiree,55+,App,4,5,4,4,4,450,9,
+R0182,Retiree,55+,App,4,4,2,4,4,481,9,
+R0183,Retiree,55+,Branch,5,4,2,5,2,350,9,
+R0184,Family,35-54,App,5,5,4,3,2,731,9,Two-factor login gives me confidence
+R0185,Retiree,55+,Branch,3,5,3,3,5,459,8,
+R0186,Student,18-24,App,4,3,3,2,4,436,5,
+R0187,Student,18-24,App,4,5,4,5,5,585,10,
+R0188,Student,18-24,App,3,2,2,1,2,367,4,
+R0189,Young professional,25-34,App,4,4,2,4,4,423,6,
+R0190,Young professional,25-34,App,4,3,3,4,4,332,9,Branch closed near me
+R0191,Young professional,25-34,Branch,5,4,4,4,5,426,10,
+R0192,Family,35-54,Phone,4,3,4,4,3,378,9,
+R0193,Student,18-24,App,3,2,4,1,4,487,5,
+R0194,Family,35-54,Online banking,2,4,3,3,3,409,6,App login takes too long
+R0195,Student,18-24,App,5,2,3,1,3,354,5,Got products I did not need
+R0196,Family,35-54,Branch,3,2,4,3,5,389,9,Branch closed near me
+R0197,Student,18-24,App,4,4,2,2,3,410,6,
+R0198,Young professional,25-34,Phone,4,3,4,3,5,364,10,Branch closed near me
+R0199,Retiree,55+,Branch,4,4,5,4,4,532,10,
+R0200,Family,35-54,App,5,4,4,4,5,501,10,Friendly staff in my branch
+R0201,Retiree,55+,Phone,4,4,4,3,4,440,10,
+R0202,Family,35-54,App,5,4,4,3,5,285,7,
+R0203,Family,35-54,Online banking,2,3,2,2,3,483,6,The app crashes sometimes
+R0204,Young professional,25-34,App,5,3,4,3,3,275,10,
+R0205,Family,35-54,Branch,3,5,4,5,4,445,10,
+R0206,Student,18-24,Online banking,5,3,4,3,3,429,8,
+R0207,Retiree,55+,Branch,3,5,3,3,3,355,7,
+R0208,Retiree,55+,Branch,3,2,4,3,4,327,7,Friendly staff in my branch
+R0209,Retiree,55+,Phone,5,3,3,4,3,343,7,
+R0210,Student,18-24,Phone,2,4,2,4,3,662,6,
+R0211,Young professional,25-34,App,3,3,3,3,2,392,5,
+R0212,Young professional,25-34,App,4,3,4,2,4,399,9,Advisor understood my situation
+R0213,Student,18-24,App,5,3,2,3,3,534,8,
+R0214,Family,35-54,Phone,3,3,3,5,4,472,5,App login takes too long
+R0215,Family,35-54,Online banking,3,3,2,3,3,546,4,Unexpected account fee last month
+R0216,Young professional,25-34,Online banking,4,2,3,4,5,281,9,
+R0217,Retiree,55+,Branch,4,4,3,3,4,297,8,Fees are hard to understand
+R0218,Family,35-54,Online banking,4,3,4,1,2,809,7,
+R0221,Retiree,55+,Online banking,3,4,5,4,5,442,10,The app crashes sometimes
+R0222,Young professional,25-34,Online banking,5,5,5,4,3,538,10,
+R0223,Family,35-54,Online banking,4,2,4,3,4,285,9,
+R0224,Family,35-54,App,3,1,2,3,3,456,7,
+R0225,Family,35-54,Phone,5,2,4,4,4,420,8,Long waiting time in the branch
+R0226,Student,18-24,App,2,5,3,3,2,501,6,The app crashes sometimes
+R0227,Family,35-54,Branch,2,3,3,1,4,443,3,
+R0228,Family,35-54,App,2,3,2,3,3,362,7,
+R0229,Retiree,55+,Branch,2,2,1,2,4,323,6,
+R0230,Retiree,55+,Branch,3,3,3,2,3,141,7,
+R0231,Young professional,25-34,App,3,3,1,2,1,536,1,
+R0232,Family,35-54,App,3,4,4,3,4,253,9,
+R0233,Retiree,55+,Online banking,4,5,2,3,2,377,6,
+R0234,Retiree,55+,Phone,2,3,3,4,4,615,8,App login takes too long
+R0235,Student,18-24,Online banking,3,1,3,3,3,375,8,Friendly staff in my branch
+R0236,Student,18-24,App,3,4,4,2,4,494,9,Got products I did not need
+R0237,Family,35-54,Online banking,4,2,2,2,3,399,2,
+R0238,Young professional,25-34,Online banking,1,2,2,3,3,504,7,
+R0239,Family,35-54,Phone,3,4,1,2,3,427,3,Please explain the fees more clearly
+R0240,Retiree,55+,Online banking,3,2,1,1,2,364,1,Fees are hard to understand
+R0241,Young professional,25-34,Phone,4,4,1,3,3,579,7,
+R0242,Young professional,25-34,Phone,4,4,5,5,4,392,10,
+R0245,Student,18-24,App,4,2,3,2,1,485,6,Two-factor login gives me confidence
+R0246,Young professional,25-34,App,3,5,3,3,4,295,9,Love the new app design
+R0247,Student,18-24,Online banking,4,4,4,3,5,514,10,Advice was too general
+R0248,Family,35-54,App,3,3,5,3,4,512,10,
+R0249,Retiree,55+,Branch,5,5,4,2,5,668,8,
+R0250,Young professional,25-34,Online banking,5,5,5,4,5,349,10,
+R0251,Young professional,25-34,App,4,3,4,2,3,499,7,
+R0252,Family,35-54,Online banking,2,4,2,5,3,230,9,
+R0253,Young professional,25-34,Online banking,4,3,3,4,4,375,9,
+R0254,Young professional,25-34,Online banking,5,4,3,5,5,435,10,
+R0255,Young professional,25-34,Branch,4,2,2,4,4,470,7,
+R0256,Young professional,25-34,App,5,4,2,3,5,417,8,
+R0257,Student,18-24,Online banking,5,4,5,4,4,413,10,Long waiting time in the branch
+R0258,Family,35-54,Branch,3,4,3,4,5,352,8,
+R0259,Family,35-54,App,3,2,2,3,3,372,5,
+R0260,Young professional,25-34,App,3,3,2,2,4,458,4,Please explain the fees more clearly
+R0261,Student,18-24,App,5,5,4,3,5,488,10,
+R0262,Family,35-54,Branch,3,3,2,3,3,497,6,Unexpected account fee last month
+R0263,Student,18-24,App,5,3,2,4,3,538,7,
+R0264,Student,18-24,App,3,5,2,3,4,560,6,
+R0265,Student,18-24,App,3,3,1,4,3,215,5,
+R0266,Student,18-24,Online banking,3,2,2,5,2,363,9,
+R0267,Retiree,55+,Phone,5,5,5,4,5,404,10,Advice was too general
+R0268,Young professional,25-34,App,4,5,5,4,2,349,10,
+R0269,Young professional,25-34,App,4,2,3,2,5,544,7,Branch closed near me
+R0270,Retiree,55+,Branch,2,4,4,3,4,509,9,
+R0271,Family,35-54,App,3,4,3,3,4,411,7,
+R0272,Young professional,25-34,App,5,4,3,4,4,437,9,
+R0273,Young professional,25-34,App,3,3,1,4,2,569,5,Please explain the fees more clearly
+R0274,Retiree,55+,App,3,3,3,4,3,383,8,
+R0275,Young professional,25-34,App,5,4,2,4,4,387,8,
+R0276,Family,35-54,App,4,4,3,4,4,527,9,
+R0277,Student,18-24,App,2,4,4,3,4,477,6,App login takes too long
+R0278,Family,35-54,Online banking,4,3,3,3,4,586,6,Branch closed near me
+R0279,Family,35-54,Online banking,3,2,3,3,3,466,3,Long waiting time in the branch
+R0280,Retiree,55+,App,4,4,2,3,2,509,7,
+R0281,Family,35-54,Branch,1,2,1,2,1,360,3,
+R0282,Young professional,25-34,App,3,2,3,3,4,315,9,
+R0283,Student,18-24,App,2,2,2,4,3,422,6,
+R0285,Family,35-54,Phone,5,4,5,5,5,470,10,
+R0286,Young professional,25-34,Online banking,5,4,3,3,5,535,8,Please explain the fees more clearly
+R0288,Family,35-54,Branch,4,3,3,4,5,398,8,Branch closed near me
+R0289,Family,35-54,Branch,5,5,3,1,5,548,6,
+R0290,Retiree,55+,Branch,3,4,1,3,3,418,6,Please explain the fees more clearly
+R0291,Student,18-24,Branch,4,1,2,3,3,536,8,
+R0292,Young professional,25-34,Online banking,4,3,3,4,4,675,8,Branch closed near me
+R0293,Family,35-54,Online banking,1,1,2,3,3,506,5,
+R0294,Family,35-54,App,4,5,3,5,4,531,10,
+R0295,Family,35-54,App,3,2,1,2,2,480,2,
+R0296,Retiree,55+,Branch,2,3,1,1,3,452,0,
+R0297,Retiree,55+,Branch,3,4,4,2,3,455,6,
+R0298,Retiree,55+,Online banking,3,4,2,3,4,431,4,Fees are hard to understand
+R0300,Young professional,25-34,Branch,5,5,3,3,5,238,8,
+R0301,Family,35-54,App,3,3,2,3,5,392,6,
+R0302,Young professional,25-34,Online banking,4,5,3,4,3,499,8,
+R0304,Family,35-54,App,3,3,4,2,3,411,6,
+R0305,Family,35-54,Branch,1,5,3,3,4,343,8,
+R0306,Young professional,25-34,App,2,4,3,4,4,474,6,Love the new app design
+R0307,Young professional,25-34,Online banking,5,4,5,3,4,522,10,Advisor understood my situation
+R0308,Young professional,25-34,App,4,2,2,1,4,590,5,Advice was too general
+R0309,Student,18-24,App,2,4,3,3,3,481,6,
+R0310,Retiree,55+,App,5,5,3,3,4,341,6,
+R0311,Family,35-54,App,4,3,4,4,4,452,10,
+R0312,Young professional,25-34,App,3,5,3,3,3,489,6,Love the new app design
+R0313,Family,35-54,App,5,5,4,5,5,585,10,
+R0314,Family,35-54,Online banking,3,5,4,5,4,177,10,Love the new app design
+R0315,Young professional,25-34,App,2,3,2,2,3,466,4,
+R0316,Retiree,55+,Phone,2,5,4,4,3,214,9,
+R0317,Retiree,55+,Online banking,4,5,3,5,5,505,10,Please explain the fees more clearly
+R0318,Young professional,25-34,Branch,5,4,3,4,5,474,10,
+R0319,Student,18-24,Branch,3,5,3,5,4,480,8,
+R0320,Family,35-54,App,2,5,3,3,3,525,7,
+R0321,Retiree,55+,Branch,2,2,1,4,5,467,6,Fees are hard to understand
+R0322,Student,18-24,Online banking,4,3,3,3,3,349,8,Friendly staff in my branch
+R0323,Family,35-54,Online banking,3,2,2,2,4,463,5,
+R0324,Retiree,55+,Online banking,5,4,3,4,4,561,9,
+R0325,Retiree,55+,Online banking,2,5,2,3,5,410,6,Love the new app design
+R0326,Student,18-24,App,3,4,1,3,3,426,3,
+R0327,Student,18-24,Branch,3,2,2,3,4,284,4,
+R0328,Retiree,55+,Branch,3,4,1,4,3,556,7,Fees are hard to understand
+R0329,Student,18-24,App,3,4,2,2,3,365,4,
+R0330,Student,18-24,Online banking,4,3,3,3,3,338,8,Friendly staff in my branch
+R0331,Family,35-54,App,5,4,4,3,5,372,8,
+R0332,Young professional,25-34,App,4,4,3,4,4,324,9,Please explain the fees more clearly
+R0334,Young professional,25-34,App,5,4,5,4,4,569,10,
+R0335,Retiree,55+,Branch,3,4,3,4,3,514,7,
+R0336,Young professional,25-34,Online banking,3,4,2,3,3,586,5,Unexpected account fee last month
+R0337,Family,35-54,Branch,2,2,2,2,4,594,6,App login takes too long
+R0338,Student,18-24,App,5,3,3,4,3,321,10,Branch closed near me
+R0339,Young professional,25-34,Online banking,4,2,2,1,4,478,2,
+R0340,Student,18-24,Branch,5,4,3,3,4,595,8,Please explain the fees more clearly
+R0341,Young professional,25-34,Branch,4,4,2,4,3,686,8,
+R0342,Young professional,25-34,App,5,3,4,2,4,261,7,
+R0343,Family,35-54,Branch,4,5,3,5,4,260,10,
+R0344,Young professional,25-34,App,2,4,2,2,3,477,4,
+R0345,Student,18-24,App,4,3,3,4,4,385,7,
+R0346,Retiree,55+,Branch,3,3,2,2,4,309,5,
+R0347,Retiree,55+,Online banking,5,5,5,4,5,467,10,
+R0348,Retiree,55+,Online banking,3,3,3,2,3,333,4,
+R0349,Young professional,25-34,App,2,3,3,2,2,163,8,App login takes too long
+R0350,Young professional,25-34,App,3,4,1,3,3,420,4,Please explain the fees more clearly
+R0351,Young professional,25-34,App,1,2,2,2,2,437,3,
+R0352,Student,18-24,Online banking,4,3,4,4,4,496,10,Friendly staff in my branch
+R0353,Student,18-24,Online banking,4,4,5,5,5,531,10,
+R0354,Family,35-54,Online banking,4,3,3,3,4,444,9,
+R0355,Student,18-24,Branch,2,2,1,3,4,396,4,
+R0357,Retiree,55+,Branch,3,5,3,4,5,234,9,
+R0358,Family,35-54,Phone,3,3,2,5,4,373,8,Fees are hard to understand
+R0359,Young professional,25-34,Online banking,5,3,2,1,5,537,5,Advisor understood my situation
+R0360,Family,35-54,Online banking,3,4,5,3,3,497,10,
+R0361,Young professional,25-34,App,5,4,5,3,5,658,10,
+R0362,Family,35-54,App,3,5,4,4,5,405,9,The app crashes sometimes
+R0363,Young professional,25-34,App,4,1,2,3,4,218,5,
+R0364,Family,35-54,App,2,3,5,5,5,517,10,
+R0365,Family,35-54,Phone,3,4,2,4,5,542,8,Fees are hard to understand
+R0366,Family,35-54,Phone,2,2,2,5,4,289,8,
+R0367,Young professional,25-34,Online banking,4,3,1,4,2,238,7,Fees are hard to understand
+R0368,Family,35-54,App,3,5,4,3,4,440,7,App login takes too long
+R0370,Student,18-24,App,5,4,4,5,4,294,10,
+R0371,Student,18-24,App,4,2,3,4,4,384,8,
+R0372,Student,18-24,Branch,5,5,4,5,5,334,10,
+R0373,Retiree,55+,App,3,3,3,3,4,287,5,
+R0374,Retiree,55+,Online banking,3,4,1,2,5,272,5,Fees are hard to understand
+R0375,Young professional,25-34,App,4,5,4,2,5,438,9,
+R0376,Retiree,55+,Branch,4,5,4,4,4,380,8,Love the new app design
+R0377,Young professional,25-34,Online banking,4,5,3,4,3,345,8,
+R0378,Family,35-54,App,3,4,3,2,4,123,8,
+R0379,Family,35-54,Online banking,4,2,3,3,4,622,7,
+R0380,Retiree,55+,Branch,3,3,3,2,3,314,7,
+R0382,Young professional,25-34,App,3,2,3,4,5,292,7,Friendly staff in my branch
+R0383,Family,35-54,Online banking,3,5,3,3,3,466,6,
+R0384,Student,18-24,App,3,3,1,3,4,249,4,
+R0385,Young professional,25-34,Branch,5,4,2,2,3,433,7,
+R0386,Young professional,25-34,Online banking,4,3,3,2,3,400,8,
+R0387,Retiree,55+,Online banking,3,4,3,4,4,527,7,
+R0388,Family,35-54,App,4,3,3,2,2,296,7,Advisor understood my situation
+R0389,Retiree,55+,Phone,3,3,3,3,4,348,7,App login takes too long
+R0390,Family,35-54,Online banking,2,2,2,2,3,395,3,
+R0391,Family,35-54,Phone,4,1,2,2,2,662,5,Branch closed near me
+R0393,Family,35-54,Online banking,3,1,2,1,2,455,1,
+R0394,Family,35-54,App,3,1,3,2,4,347,8,Long waiting time in the branch
+R0395,Young professional,25-34,Online banking,3,3,3,3,4,457,5,
+R0396,Student,18-24,Online banking,4,2,1,3,3,496,5,
+R0397,Family,35-54,Online banking,3,3,4,5,3,438,8,
+R0398,Student,18-24,Branch,4,3,2,1,2,452,4,
+R0399,Retiree,55+,Branch,3,4,4,3,3,453,8,App login takes too long
+R0401,Young professional,25-34,App,3,4,3,3,4,397,5,
+R0402,Retiree,55+,Phone,3,4,3,3,5,232,8,The app crashes sometimes
+R0403,Student,18-24,Online banking,5,5,2,1,2,381,5,
+R0404,Family,35-54,Online banking,3,2,4,4,4,333,8,Long waiting time in the branch
+R0405,Student,18-24,Online banking,3,4,3,2,4,392,6,
+R0406,Retiree,55+,Branch,3,3,3,4,4,506,9,
+R0407,Family,35-54,Branch,2,4,4,3,5,465,8,
+R0408,Retiree,55+,Online banking,2,4,4,2,4,475,8,Love the new app design
+R0409,Young professional,25-34,App,5,3,4,3,4,548,8,
+R0410,Retiree,55+,Branch,4,4,4,5,4,148,10,
+R0411,Family,35-54,Online banking,3,3,2,5,5,470,9,Fees are hard to understand
+R0412,Family,35-54,Phone,4,3,3,4,4,418,10,
+R0413,Retiree,55+,App,2,3,3,4,4,410,9,
+R0414,Young professional,25-34,App,3,2,4,3,4,271,9,Branch closed near me
+R0415,Young professional,25-34,App,3,3,4,4,4,484,10,
+R0416,Family,35-54,Branch,2,3,2,3,2,552,4,App login takes too long
+R0417,Retiree,55+,Phone,5,5,4,4,4,539,10,
+R0418,Young professional,25-34,App,2,2,3,2,4,411,5,
+R0419,Family,35-54,Online banking,4,3,3,3,4,494,7,
+R0420,Young professional,25-34,App,4,2,2,2,2,526,6,Friendly staff in my branch
+R0421,Family,35-54,Phone,3,3,1,3,4,630,5,Fees are hard to understand
+R0422,Family,35-54,App,3,3,4,3,4,561,10,App login takes too long
+R0423,Student,18-24,App,4,5,4,5,5,437,9,Love the new app design
+R0424,Family,35-54,Online banking,4,5,3,3,5,432,9,Fees are hard to understand
+R0425,Student,18-24,Phone,4,4,2,4,3,440,6,Please explain the fees more clearly
+R0426,Retiree,55+,Branch,3,4,3,3,4,447,7,The app crashes sometimes
+R0427,Young professional,25-34,App,4,5,4,4,3,364,7,
+R0428,Young professional,25-34,App,5,5,3,2,3,509,8,
+R0429,Family,35-54,Phone,3,3,2,5,5,341,8,Fees are hard to understand
+R0430,Family,35-54,Online banking,4,4,4,3,5,329,8,Advisor understood my situation
+R0431,Family,35-54,App,4,5,3,3,3,461,6,Fees are hard to understand
+R0432,Student,18-24,App,4,3,1,3,4,355,4,
+R0433,Family,35-54,App,1,3,2,4,2,393,7,
+R0434,Family,35-54,Online banking,3,3,2,3,4,183,6,
+R0435,Retiree,55+,Branch,3,2,2,1,3,512,3,
+R0436,Student,18-24,App,2,2,2,2,3,420,5,The app crashes sometimes
+R0437,Young professional,25-34,Online banking,5,3,4,5,5,406,10,
+R0438,Family,35-54,App,3,3,3,2,4,473,7,Got products I did not need
+R0439,Family,35-54,Online banking,2,1,2,2,3,445,5,
+R0440,Student,18-24,Branch,5,5,3,3,4,340,9,
+R0441,Family,35-54,Online banking,2,5,4,5,4,650,10,
+R0442,Young professional,25-34,App,3,4,4,3,4,369,7,App login takes too long
+R0443,Young professional,25-34,App,2,3,3,4,2,532,7,
+R0444,Retiree,55+,Phone,2,5,3,2,4,630,6,
+R0445,Young professional,25-34,App,4,5,1,3,4,349,5,
+R0446,Young professional,25-34,App,5,5,2,5,4,431,9,
+R0447,Family,35-54,App,5,5,3,5,5,327,10,Please explain the fees more clearly
+R0448,Family,35-54,Online banking,5,3,4,2,3,541,8,Advice was too general
+R0449,Family,35-54,Online banking,5,5,2,5,4,382,10,
+R0450,Retiree,55+,Online banking,5,4,5,5,4,294,10,
+R0451,Young professional,25-34,Online banking,4,3,4,3,5,571,8,Long waiting time in the branch
+R0452,Family,35-54,Online banking,3,1,1,3,2,525,5,
+R0453,Retiree,55+,Online banking,3,4,3,3,4,319,9,
+R0454,Family,35-54,App,3,5,3,3,4,556,7,
+R0456,Young professional,25-34,App,5,5,4,3,5,731,9,
+R0457,Family,35-54,App,3,5,2,3,3,617,6,
+R0458,Young professional,25-34,App,4,3,1,2,3,357,5,
+R0459,Family,35-54,Online banking,5,4,3,4,5,389,10,Fees are hard to understand
+R0460,Young professional,25-34,Online banking,3,4,3,2,5,320,7,
+R0461,Young professional,25-34,App,4,4,2,3,5,436,6,
+R0462,Family,35-54,Branch,3,4,5,4,5,426,9,The app crashes sometimes
+R0463,Family,35-54,Online banking,4,3,3,3,5,505,8,
+R0464,Young professional,25-34,App,4,4,5,4,4,430,10,Love the new app design
+R0465,Retiree,55+,Online banking,3,1,2,4,2,252,7,Long waiting time in the branch
+R0466,Young professional,25-34,Branch,4,3,2,4,4,327,10,Fees are hard to understand
+R0467,Retiree,55+,Branch,2,5,3,2,5,582,7,
+R0469,Young professional,25-34,Phone,3,4,3,4,3,402,7,
+R0470,Family,35-54,Branch,4,5,3,4,5,405,10,Unexpected account fee last month
+R0471,Student,18-24,Online banking,4,4,3,2,4,401,8,Got products I did not need
+R0472,Young professional,25-34,Online banking,4,3,4,3,3,423,10,
+R0473,Retiree,55+,Online banking,3,4,3,5,4,228,10,App login takes too long
+R0474,Family,35-54,App,3,3,3,3,1,523,7,Good fraud protection
+R0475,Family,35-54,Online banking,3,3,2,2,3,345,7,
+R0476,Family,35-54,Branch,4,5,3,3,5,437,7,
+R0477,Family,35-54,App,5,5,3,3,4,131,9,
+R0478,Family,35-54,Online banking,2,3,2,3,2,447,6,
+R0479,Young professional,25-34,App,5,3,4,5,4,573,10,
+R0480,Young professional,25-34,Online banking,3,2,3,2,2,164,4,
+R0481,Young professional,25-34,Online banking,4,3,2,3,5,594,7,Fees are hard to understand
+R0482,Young professional,25-34,App,4,5,4,3,4,474,9,Advice was too general
+R0483,Young professional,25-34,Online banking,5,4,2,3,3,336,7,
+R0484,Retiree,55+,Phone,2,3,3,3,4,238,8,
+R0485,Young professional,25-34,App,4,3,3,4,3,553,7,
+R0486,Young professional,25-34,App,3,4,4,2,4,450,8,
+R0487,Young professional,25-34,Online banking,4,5,5,4,5,488,10,App login takes too long
+R0488,Family,35-54,Online banking,3,3,3,4,2,389,7,
+R0489,Retiree,55+,App,4,5,4,4,5,329,10,Love the new app design
+R0490,Retiree,55+,Branch,2,5,4,4,3,520,8,The app crashes sometimes
+R0491,Young professional,25-34,Online banking,3,3,3,3,5,311,9,
+R0492,Young professional,25-34,App,4,5,5,3,4,523,10,Got products I did not need
+R0493,Retiree,55+,Branch,5,5,3,4,3,229,7,Fees are hard to understand
+R0494,Family,35-54,App,5,4,5,4,3,314,10,
+R0495,Family,35-54,Online banking,4,4,4,2,5,254,10,
+R0496,Student,18-24,Online banking,2,3,3,3,5,570,7,App login takes too long
+R0497,Retiree,55+,App,3,3,2,4,2,219,6,
+R0498,Young professional,25-34,App,5,3,4,3,5,289,8,
+R0499,Family,35-54,Online banking,4,3,2,5,4,496,7,
+R0500,Young professional,25-34,App,5,5,3,5,4,446,10,
+R0501,Young professional,25-34,Online banking,4,4,4,3,4,671,10,
+R0502,Retiree,55+,Branch,5,5,2,4,4,631,8,
+R0504,Young professional,25-34,App,4,1,3,4,4,499,9,Long waiting time in the branch
+R0505,Family,35-54,App,1,3,2,3,1,211,3,
+R0506,Young professional,25-34,App,5,1,2,1,5,319,7,
+R0507,Young professional,25-34,App,3,3,2,1,4,382,6,Advisor understood my situation
+R0509,Young professional,25-34,App,5,3,2,3,3,262,9,
+R0510,Young professional,25-34,Branch,4,5,4,4,4,313,10,
+R0511,Family,35-54,Online banking,4,2,4,4,4,323,10,
+R0512,Family,35-54,Phone,4,5,5,5,5,542,10,
+R0513,Student,18-24,App,5,4,5,3,5,469,8,
+R0514,Family,35-54,App,3,2,3,4,3,382,6,
+R0515,Retiree,55+,Branch,5,4,3,2,3,388,8,
+R0516,Young professional,25-34,Branch,5,3,2,4,5,453,8,Fees are hard to understand
+R0517,Student,18-24,App,4,3,4,5,4,340,10,
+R0518,Family,35-54,Branch,4,2,3,2,5,390,9,
+R0519,Young professional,25-34,App,4,5,3,4,3,222,9,Fees are hard to understand
+R0520,Family,35-54,App,4,4,5,4,5,497,10,App login takes too long
+R0521,Young professional,25-34,Online banking,5,1,3,2,3,530,6,Branch closed near me
+R0523,Young professional,25-34,App,3,3,3,2,4,475,9,Got products I did not need
+R0525,Family,35-54,App,3,4,2,4,4,654,7,Fees are hard to understand
+R0526,Family,35-54,Phone,1,2,3,4,3,443,7,The app crashes sometimes
+R0527,Young professional,25-34,App,5,4,3,3,5,268,6,
+R0528,Retiree,55+,Online banking,2,3,2,1,2,300,3,
+R0529,Young professional,25-34,Online banking,4,3,3,5,5,502,8,Long waiting time in the branch
+R0530,Young professional,25-34,App,3,2,2,4,4,542,6,Branch closed near me
+R0531,Young professional,25-34,App,3,3,2,4,4,508,9,Unexpected account fee last month
+R0533,Young professional,25-34,Online banking,3,2,1,1,4,441,4,Fees are hard to understand
+R0534,Family,35-54,App,5,3,3,3,4,249,9,Friendly staff in my branch
+R0535,Family,35-54,App,4,4,4,3,4,338,10,Advisor understood my situation
+R0536,Young professional,25-34,Online banking,5,5,4,5,5,212,10,
+R0537,Student,18-24,App,3,5,3,4,5,375,7,
+R0538,Young professional,25-34,Phone,4,3,3,4,3,263,8,Long waiting time in the branch
+R0539,Family,35-54,Branch,1,3,2,2,3,431,5,
+R0540,Family,35-54,Phone,5,5,5,3,4,400,10,
+R0541,Retiree,55+,Phone,4,4,2,4,5,196,7,Unexpected account fee last month
+R0542,Family,35-54,Phone,3,4,3,4,3,504,10,The app crashes sometimes
+R0543,Family,35-54,App,3,3,3,3,4,507,9,
+R0545,Family,35-54,App,2,4,3,4,4,436,7,App login takes too long
+R0547,Young professional,25-34,App,3,5,4,5,4,386,10,Love the new app design
+R0548,Young professional,25-34,App,4,4,3,4,5,518,8,Unexpected account fee last month
+R0549,Family,35-54,Online banking,3,4,2,3,4,441,7,
+R0550,Student,18-24,Online banking,3,5,2,3,3,543,7,
+R0551,Young professional,25-34,App,5,3,3,5,5,441,10,
+R0552,Family,35-54,App,3,3,3,2,4,400,10,
+R0553,Student,18-24,App,4,4,2,3,4,478,8,Unexpected account fee last month
+R0554,Student,18-24,Phone,4,4,5,3,5,509,10,Advice was too general
+R0555,Student,18-24,Online banking,4,5,4,4,4,448,10,Love the new app design
+R0556,Young professional,25-34,App,5,4,2,4,4,367,10,
+R0557,Retiree,55+,App,2,5,3,3,3,328,8,
+R0558,Student,18-24,App,4,4,2,3,3,376,5,Please explain the fees more clearly
+R0560,Student,18-24,Online banking,3,4,4,4,5,442,10,Love the new app design
+R0561,Young professional,25-34,Online banking,4,3,2,4,4,438,7,
+R0562,Student,18-24,Branch,3,2,3,3,3,409,7,
+R0563,Young professional,25-34,App,4,3,1,2,5,418,5,
+R0564,Student,18-24,Branch,5,2,3,3,5,438,8,
+R0565,Young professional,25-34,App,1,3,4,3,3,599,7,
+R0566,Family,35-54,Phone,2,4,1,1,2,558,3,Fees are hard to understand
+R0567,Young professional,25-34,Branch,5,4,3,2,2,352,5,
+R0568,Family,35-54,Online banking,4,5,4,2,4,467,9,
+R0569,Young professional,25-34,Branch,5,3,2,3,4,380,7,
+R0570,Young professional,25-34,Online banking,5,5,3,4,4,407,10,
+R0571,Retiree,55+,Online banking,1,2,1,1,3,390,0,
+R0572,Student,18-24,Online banking,3,3,3,3,2,346,9,Two-factor login gives me confidence
+R0573,Retiree,55+,Branch,4,5,3,3,5,261,6,Please explain the fees more clearly
+R0574,Retiree,55+,Branch,4,3,3,3,3,134,6,Long waiting time in the branch
+R0575,Family,35-54,App,2,4,3,3,3,441,8,The app crashes sometimes
+R0576,Student,18-24,Branch,5,5,4,4,5,555,10,
+R0577,Family,35-54,Online banking,3,3,3,4,2,313,7,Two-factor login gives me confidence
+R0578,Family,35-54,App,1,2,2,2,4,477,1,
+R0579,Family,35-54,App,2,3,3,3,4,373,6,The app crashes sometimes
+R0580,Young professional,25-34,App,5,3,2,2,4,450,6,
+R0583,Student,18-24,App,5,2,2,2,2,405,6,
+R0584,Young professional,25-34,App,4,3,4,3,5,143,10,
+R0585,Student,18-24,App,4,3,4,4,4,443,9,
+R0586,Retiree,55+,Phone,1,2,1,4,3,402,4,
+R0587,Retiree,55+,Phone,4,3,4,4,3,131,10,
+R0588,Retiree,55+,Online banking,3,4,2,3,5,493,5,Fees are hard to understand
+R0589,Family,35-54,App,4,2,1,2,4,414,6,
+R0590,Family,35-54,Online banking,3,2,3,5,3,441,9,
+R0591,Family,35-54,Online banking,4,3,2,5,4,459,10,Unexpected account fee last month
+R0592,Family,35-54,App,1,4,3,3,2,369,5,
+R0593,Retiree,55+,Branch,3,2,1,3,3,293,5,
+R0594,Family,35-54,App,3,2,5,2,4,366,9,
+R0595,Young professional,25-34,Phone,4,5,3,4,5,368,9,
+R0596,Family,35-54,Online banking,2,5,3,4,5,675,9,
+R0598,Family,35-54,App,5,4,4,4,5,361,10,
+R0599,Family,35-54,App,2,3,2,2,4,369,4,
+R0600,Young professional,25-34,App,5,3,4,4,3,455,10,Branch closed near me
+R0601,Retiree,55+,Branch,4,4,5,4,5,483,10,
+R0602,Family,35-54,App,5,4,4,2,5,337,7,
+R0603,Young professional,25-34,Branch,4,4,3,3,3,301,7,Fees are hard to understand
+R0604,Student,18-24,App,5,1,3,4,2,642,8,
+R0605,Student,18-24,App,4,2,3,3,5,540,7,
+R0606,Young professional,25-34,Branch,3,2,3,3,5,237,9,Branch closed near me
+R0607,Young professional,25-34,Phone,2,3,2,1,2,212,4,Advisor understood my situation
+R0608,Young professional,25-34,App,3,5,5,5,5,321,10,
+R0609,Retiree,55+,Online banking,3,3,3,3,5,442,7,
+R0610,Young professional,25-34,App,5,5,2,3,4,480,7,
+R0611,Retiree,55+,Branch,3,4,2,2,3,377,6,Unexpected account fee last month
+R0613,Retiree,55+,Branch,5,5,2,4,5,442,9,Please explain the fees more clearly
+R0614,Young professional,25-34,App,3,5,3,3,5,487,8,App login takes too long
+R0615,Student,18-24,App,4,4,3,4,3,417,8,Please explain the fees more clearly
+R0616,Family,35-54,App,3,3,2,3,2,359,6,
+R0617,Young professional,25-34,App,4,4,2,5,2,484,6,
+R0618,Student,18-24,Phone,2,2,3,1,1,410,4,Got products I did not need
+R0619,Family,35-54,Online banking,3,2,3,1,2,286,3,Advisor understood my situation
+R0621,Young professional,25-34,Online banking,3,3,4,3,3,266,10,
+R0622,Young professional,25-34,App,5,3,4,3,3,529,8,
+R0623,Retiree,55+,Online banking,2,4,2,4,4,471,4,
+R0624,Young professional,25-34,App,3,5,5,3,5,300,10,
+R0625,Family,35-54,Branch,5,5,3,3,4,441,7,
+R0627,Retiree,55+,Branch,4,3,3,5,5,166,10,
+R0628,Student,18-24,App,3,3,3,3,4,400,9,Love the new app design
+R0629,Family,35-54,App,3,3,2,3,3,609,6,Unexpected account fee last month
+R0630,Student,18-24,Branch,5,3,3,3,5,235,10,Branch closed near me
+R0631,Family,35-54,Online banking,4,2,3,3,3,397,7,Friendly staff in my branch
+R0632,Retiree,55+,Branch,3,5,3,4,5,250,10,Love the new app design
+R0633,Student,18-24,App,2,3,2,5,2,408,6,
+R0634,Young professional,25-34,Branch,5,3,4,3,5,136,10,
+R0635,Family,35-54,Online banking,5,3,3,5,5,227,10,Branch closed near me
+R0636,Family,35-54,Phone,3,3,3,2,2,354,7,
+R0637,Young professional,25-34,App,4,3,3,3,5,433,8,
+R0638,Family,35-54,Online banking,5,4,3,2,4,461,5,Got products I did not need
+R0639,Young professional,25-34,App,3,1,2,2,2,466,4,Long waiting time in the branch
+R0640,Retiree,55+,Branch,3,2,2,2,5,551,4,
+R0641,Young professional,25-34,App,3,4,4,4,4,498,10,
+R0642,Family,35-54,Online banking,4,5,4,5,4,503,10,
+R0643,Family,35-54,Online banking,3,4,3,3,4,302,8,
+R0644,Family,35-54,Online banking,3,4,3,3,4,398,6,App login takes too long
+R0645,Young professional,25-34,App,5,5,3,4,5,790,10,Fees are hard to understand
+R0646,Family,35-54,App,2,3,2,3,4,682,4,App login takes too long
+R0647,Family,35-54,App,5,3,3,5,5,514,10,Branch closed near me
+R0648,Young professional,25-34,App,3,2,2,4,4,503,10,Long waiting time in the branch
+R0649,Student,18-24,App,4,4,3,4,5,532,9,
+R0650,Retiree,55+,Branch,4,5,3,4,5,369,8,
+R0651,Family,35-54,Online banking,2,3,3,3,4,646,8,
+R0652,Young professional,25-34,Online banking,4,4,2,4,1,372,8,Two-factor login gives me confidence
+R0653,Family,35-54,Branch,3,2,2,2,2,407,6,
+R0654,Young professional,25-34,App,3,4,1,4,3,672,3,Fees are hard to understand
+R0655,Young professional,25-34,Online banking,5,3,1,4,3,172,6,
+R0656,Retiree,55+,Online banking,3,3,3,4,4,459,6,App login takes too long
+R0657,Young professional,25-34,Online banking,4,2,1,2,2,214,6,
+R0658,Young professional,25-34,Online banking,3,2,2,2,3,340,5,
+R0659,Young professional,25-34,App,3,2,2,3,4,406,5,
+R0661,Young professional,25-34,Online banking,3,4,1,4,1,437,5,Fees are hard to understand
+R0663,Student,18-24,App,5,4,3,3,4,404,10,
+R0664,Student,18-24,App,3,4,3,5,5,276,9,
+R0665,Young professional,25-34,App,3,3,2,3,5,371,4,
+R0666,Young professional,25-34,App,2,4,3,4,3,253,9,Love the new app design
+R0667,Family,35-54,App,5,5,4,5,5,494,10,
+R0668,Retiree,55+,Phone,2,2,3,1,4,264,7,
+R0669,Young professional,25-34,Online banking,4,5,5,4,5,498,10,
+R0670,Family,35-54,App,2,4,3,2,4,368,5,App login takes too long
+R0671,Family,35-54,Online banking,2,1,2,1,2,381,4,
+R0672,Student,18-24,App,5,5,4,3,5,556,10,
+R0673,Student,18-24,Online banking,5,4,4,3,5,429,10,Advice was too general
+R0674,Retiree,55+,Branch,1,3,2,3,4,192,7,
+R0675,Young professional,25-34,App,5,3,2,3,4,475,6,Please explain the fees more clearly
+R0677,Student,18-24,Online banking,5,5,1,2,3,448,6,
+R0678,Family,35-54,App,3,4,2,2,1,369,2,Two-factor login gives me confidence
+R0679,Retiree,55+,Online banking,3,2,3,3,4,251,5,
+R0680,Retiree,55+,App,3,4,3,2,4,426,6,Advisor understood my situation
+R0681,Student,18-24,Branch,5,4,2,2,3,380,6,
+R0682,Family,35-54,Online banking,4,3,3,4,4,654,9,Long waiting time in the branch
+R0683,Young professional,25-34,Phone,4,3,3,3,5,364,8,
+R0684,Family,35-54,Branch,5,3,3,4,5,647,9,
+R0685,Student,18-24,Online banking,3,5,2,3,2,580,6,Unexpected account fee last month
+R0686,Young professional,25-34,App,5,5,3,4,4,344,9,
+R0687,Retiree,55+,Online banking,3,3,1,4,2,320,6,
+R0688,Young professional,25-34,Online banking,3,3,3,2,2,573,7,
+R0689,Young professional,25-34,App,5,4,3,5,5,400,10,
+R0690,Retiree,55+,Branch,1,3,3,5,5,435,9,
+R0691,Young professional,25-34,App,4,4,3,4,5,386,8,
+R0692,Student,18-24,Online banking,5,3,3,5,4,273,10,Friendly staff in my branch
+R0693,Young professional,25-34,App,3,4,2,1,3,372,3,
+R0694,Student,18-24,App,2,3,3,4,4,302,10,
+R0695,Student,18-24,App,5,2,2,3,4,234,7,
+R0696,Family,35-54,Phone,3,4,2,1,2,382,4,
+R0697,Retiree,55+,Online banking,3,4,3,4,3,629,7,The app crashes sometimes
+R0698,Family,35-54,App,4,4,3,5,5,609,10,
+R0699,Family,35-54,App,2,3,3,4,4,409,8,The app crashes sometimes
+R0701,Family,35-54,App,3,4,3,3,4,477,7,
+R0702,Family,35-54,Online banking,3,2,3,3,5,578,6,
+R0703,Family,35-54,Online banking,3,5,2,3,4,454,6,
+R0704,Retiree,55+,App,5,4,2,5,5,360,9,
+R0705,Family,35-54,Branch,3,2,3,4,5,370,9,
+R0706,Young professional,25-34,App,4,4,2,3,5,551,8,Unexpected account fee last month
+R0707,Family,35-54,Online banking,3,4,1,3,3,727,4,Please explain the fees more clearly
+R0708,Family,35-54,Online banking,3,3,1,4,4,342,3,
+R0709,Student,18-24,App,3,2,3,3,3,172,7,
+R0710,Family,35-54,Online banking,1,4,2,5,2,513,4,
+R0711,Retiree,55+,Phone,2,2,1,5,4,407,4,
+R0712,Student,18-24,App,3,3,5,2,5,433,10,Advice was too general
+R0713,Family,35-54,App,5,3,3,3,5,564,9,
+R0714,Family,35-54,Online banking,4,3,2,2,2,425,4,
+R0715,Young professional,25-34,Phone,3,4,3,2,4,258,6,Advice was too general
+R0716,Young professional,25-34,Branch,4,2,1,3,4,182,5,Please explain the fees more clearly
+R0717,Young professional,25-34,Online banking,4,5,5,3,4,411,8,
+R0719,Family,35-54,App,4,3,3,4,5,451,9,
+R0720,Family,35-54,Branch,4,3,3,4,5,264,10,Friendly staff in my branch
+R0721,Student,18-24,App,5,4,3,4,5,374,8,Please explain the fees more clearly
+R0722,Retiree,55+,Branch,3,3,4,3,2,241,9,
+R0723,Retiree,55+,App,4,5,2,5,3,373,7,Please explain the fees more clearly
+R0724,Student,18-24,App,5,3,4,5,5,363,10,
+R0725,Young professional,25-34,Online banking,3,3,2,3,4,488,5,
+R0726,Student,18-24,App,5,5,4,5,5,577,10,
+R0727,Retiree,55+,App,5,5,5,3,5,395,10,
+R0728,Retiree,55+,Phone,4,3,3,4,4,313,8,
+R0730,Young professional,25-34,Online banking,4,4,3,5,4,460,10,
+R0731,Young professional,25-34,Online banking,5,4,3,4,3,490,9,Unexpected account fee last month
+R0732,Young professional,25-34,Online banking,3,4,4,3,4,489,10,
+R0733,Retiree,55+,Branch,2,4,2,4,3,591,7,Love the new app design
+R0734,Student,18-24,Branch,4,3,2,2,4,537,2,Fees are hard to understand
+R0735,Student,18-24,App,2,4,2,4,4,498,6,
+R0736,Family,35-54,App,5,1,2,3,3,508,4,Long waiting time in the branch
+R0737,Family,35-54,Online banking,4,3,2,3,5,314,6,
+R0738,Family,35-54,Online banking,3,4,3,3,3,344,8,App login takes too long
+R0739,Young professional,25-34,App,3,1,1,2,3,404,2,Branch closed near me
+R0740,Student,18-24,Branch,4,5,4,4,5,428,9,App login takes too long
+R0741,Young professional,25-34,App,3,3,2,3,5,419,7,
+R0742,Retiree,55+,Online banking,4,4,5,4,2,454,10,Good fraud protection
+R0743,Family,35-54,Branch,4,2,4,2,4,420,10,
+R0744,Student,18-24,App,4,3,4,3,5,366,10,Long waiting time in the branch
+R0745,Retiree,55+,Online banking,4,4,3,4,5,223,10,
+R0746,Young professional,25-34,Phone,4,4,3,2,2,517,9,
+R0747,Family,35-54,Branch,3,2,3,3,2,487,6,
+R0748,Student,18-24,App,3,5,3,3,4,312,8,
+R0749,Retiree,55+,Phone,5,5,5,3,5,476,10,
+R0750,Student,18-24,App,4,1,1,2,4,464,4,Branch closed near me
+R0751,Young professional,25-34,Phone,5,5,4,4,4,426,10,
+R0752,Family,35-54,Branch,3,4,2,4,5,197,9,Fees are hard to understand
+R0753,Family,35-54,Branch,3,4,3,3,4,273,7,App login takes too long
+R0754,Student,18-24,Online banking,5,5,2,5,3,345,8,
+R0755,Student,18-24,App,5,2,2,4,2,610,6,
+R0756,Young professional,25-34,Online banking,3,4,3,4,3,314,6,
+R0757,Student,18-24,App,4,5,3,5,5,375,10,Fees are hard to understand
+R0758,Young professional,25-34,App,4,3,2,3,5,284,9,
+R0759,Student,18-24,App,5,3,3,3,3,358,5,Long waiting time in the branch
+R0760,Young professional,25-34,App,3,1,3,4,5,458,6,
+R0761,Young professional,25-34,Branch,4,3,4,4,2,169,10,Good fraud protection
+R0763,Young professional,25-34,Online banking,5,1,3,2,3,496,7,Friendly staff in my branch
+R0764,Student,18-24,Online banking,5,3,4,2,5,421,7,Advice was too general
+R0765,Young professional,25-34,App,3,3,1,3,3,344,5,
+R0766,Family,35-54,App,3,4,2,4,3,533,8,
+R0767,Young professional,25-34,Branch,5,5,4,2,4,533,9,
+R0768,Young professional,25-34,Phone,3,1,1,2,4,166,5,Branch closed near me
+R0769,Family,35-54,App,2,3,2,4,4,397,7,The app crashes sometimes
+R0770,Young professional,25-34,Online banking,3,4,3,3,2,550,8,
+R0771,Retiree,55+,Online banking,2,2,2,4,3,337,9,
+R0772,Retiree,55+,App,4,5,4,5,5,379,10,
+R0773,Young professional,25-34,App,2,4,1,1,3,531,2,Unexpected account fee last month
+R0774,Family,35-54,Phone,1,4,2,2,4,385,3,
+R0775,Young professional,25-34,App,4,5,5,5,5,273,10,
+R0776,Student,18-24,App,3,1,3,4,5,335,8,Friendly staff in my branch
+R0777,Young professional,25-34,App,5,4,2,5,4,258,9,
+R0778,Family,35-54,App,4,4,4,2,5,483,8,
+R0780,Student,18-24,Online banking,3,3,2,4,4,537,7,Unexpected account fee last month
+R0782,Young professional,25-34,Online banking,3,4,2,5,4,422,8,
+R0783,Student,18-24,App,2,3,5,2,4,241,9,App login takes too long
+R0784,Retiree,55+,Branch,4,4,2,3,3,379,5,Please explain the fees more clearly
+R0785,Family,35-54,Online banking,4,3,4,2,4,539,10,
+R0786,Student,18-24,Branch,4,3,2,4,3,551,8,Fees are hard to understand
+R0787,Retiree,55+,Online banking,4,5,3,3,5,573,9,
+R0788,Student,18-24,App,3,4,3,4,3,406,9,App login takes too long
+R0789,Student,18-24,App,3,3,2,3,3,430,7,Fees are hard to understand
+R0790,Young professional,25-34,Phone,4,2,3,3,3,445,8,Branch closed near me
+R0791,Retiree,55+,Phone,3,4,4,2,4,491,8,
+R0792,Student,18-24,Branch,4,4,2,3,4,369,6,
+R0793,Retiree,55+,Branch,2,3,3,4,4,549,6,
+R0794,Family,35-54,App,2,4,3,2,3,456,6,The app crashes sometimes
+R0795,Student,18-24,Branch,5,4,3,3,2,554,7,
+R0796,Family,35-54,Branch,3,1,1,2,4,474,3,
+R0797,Young professional,25-34,Branch,2,3,1,3,2,498,7,
+R0799,Family,35-54,App,2,5,3,3,3,367,7,App login takes too long
+R0800,Family,35-54,App,4,4,2,3,5,262,8,Unexpected account fee last month
